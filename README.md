@@ -6,9 +6,7 @@
 <details>
   <summary>:zap: About me</summary>
   
-- 🌱 ...
-- ⭐ I like eating 🍍, listening to music 🎶, playing game 🎮, watching anime/movie 📺
-- 👨‍💻 Love doing some either random tiny or bigger projects
+- 🌱 Former web developer, still coding for fun as a hobby
   
 </details>
 
